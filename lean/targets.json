@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-073858-B3EE-ErdosMaximumTermConstantHasSothanaphanImprovedLowerBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "77c329a462e8aff0d309189b382d5e71a3f0fc7e54fe5850095aad264b3519f1",
+      "source": {
+        "revision": "369024ca5de09d5807f8041ef21c875cbf7431d6",
+        "path": "README.md",
+        "sha256": "784bbacbc297533434193c45e8b6747d62d4426833db57a2e741120f7ec64285",
+        "authors": [
+          "Nat Sothanaphan"
+        ],
+        "locator": "Nat Sothanaphan, 27 February 2026, Section 3, Theorem 1 (printed p. 2, PDF p. 2). Section 4 (pp. 3–4) gives the interval-arithmetic certification.",
+        "prior_credit": "Nat Sothanaphan reports the certified computation and discloses near-autonomous GPT-5.2 Thinking assistance. The result uses the entire-function family and the reciprocal formula of Yixin He and Quanyu Tang. Their Theorem 1.2 gives the earlier, weaker strict lower bound."
+      },
+      "reading": {
+        "en": {
+          "statement": "There exist a function $f:\\mathbb{C}\\to\\mathbb{C}$ and a sequence $(a_n)_{n\\ge 0}$ of complex coefficients such that $f$ is transcendental entire with power series\n\n$$\nf(z)=\\sum_{n=0}^{\\infty}a_n z^n\\qquad (z\\in\\mathbb{C})\n$$\n\nand\n\n$$\n\\liminf_{r\\to+\\infty}\\frac{\\mu(r,f)}{M(r,f)}\\ge\\frac{585078819653}{10^{12}}=0.585078819653.\n$$\n\nFor real $r>0$, the maximum term and maximum modulus are\n\n$$\n\\mu(r,f)=\\max_{n\\ge 0}|a_n|r^n,\\qquad M(r,f)=\\max_{|z|=r}|f(z)|.\n$$\n\nThe witness gives the same lower bound for the Erdős constant $B$, the supremum of these lower limits over all transcendental entire functions. The exact value of $B$ remains open.",
+          "title": "Sothanaphan’s improved lower bound for the Erdős maximum-term constant",
+          "value": "Formalization would certify that a single transcendental entire function attains at least the stated threshold in its asymptotic maximum-term ratio, sharpening He and Tang’s published lower bound."
+        },
+        "zh": {
+          "statement": "存在函数 $f:\\mathbb{C}\\to\\mathbb{C}$ 与复系数序列 $(a_n)_{n\\ge 0}$，使得 $f$ 是超越整函数，其幂级数展开为\n\n$$\nf(z)=\\sum_{n=0}^{\\infty}a_n z^n\\qquad (z\\in\\mathbb{C}),\n$$\n\n并且\n\n$$\n\\liminf_{r\\to+\\infty}\\frac{\\mu(r,f)}{M(r,f)}\\ge\\frac{585078819653}{10^{12}}=0.585078819653.\n$$\n\n对实数 $r>0$，最大项与最大模分别为\n\n$$\n\\mu(r,f)=\\max_{n\\ge 0}|a_n|r^n,\\qquad M(r,f)=\\max_{|z|=r}|f(z)|.\n$$\n\n埃尔德什常数 $B$ 是上述下极限在所有超越整函数上的上确界，因此同一个见证函数给出了 $B$ 的这一精确下界。$B$ 的确切值仍是开放问题。",
+          "title": "Sothanaphan 对埃尔德什最大项常数的改进下界",
+          "value": "形式化可核验确有一个超越整函数，其最大项与最大模之比的下极限达到或超过给定阈值，从而加强 He 与 Tang 已发表的下界。"
+        }
+      }
+    }
+  }
 }
